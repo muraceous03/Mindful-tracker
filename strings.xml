@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Mindful Budget</string>
+    <string name="widget_name">Mindful Debt &amp; Budget</string>
+    <string name="widget_description">Shows your daily safe-to-spend, monthly budget left, and total debt on your lockscreen or home screen.</string>
+</resources>
